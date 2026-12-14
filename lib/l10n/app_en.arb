@@ -1,0 +1,22 @@
+{
+  "appTitle": "Eco Recycle",
+  "getStarted": "Get Started",
+  "signIn": "Sign In",
+
+  "sections": "Sections",
+  "paymentMethods": "Payment Methods",
+  "categories": "Categories",
+  "services": "Services",
+  "settings": "Settings",
+
+  "language": "Language",
+  "notifications": "Notifications",
+  "privacy": "Privacy",
+  "logout": "Logout",
+
+  "news": "News",
+  "plasticTips": "Plastic recycling tips",
+  "plasticTipsSub": "How to sort your waste correctly",
+  "pickupUpdates": "Pickup schedule updates",
+  "pickupUpdatesSub": "New pickup days in your area"
+}

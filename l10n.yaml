@@ -1,0 +1,9 @@
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-dir: lib/gen_l10n
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+
+# NOTE:
+# The "synthetic-package" option was removed from Flutter.
+# Flutter now generates localizations under .dart_tool/flutter_gen/gen_l10n.

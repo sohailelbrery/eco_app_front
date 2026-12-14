@@ -1,0 +1,22 @@
+{
+  "appTitle": "إيكو ريسايكل",
+  "getStarted": "ابدأ الآن",
+  "signIn": "تسجيل الدخول",
+
+  "sections": "الأقسام",
+  "paymentMethods": "طرق الدفع",
+  "categories": "التصنيفات",
+  "services": "الخدمات",
+  "settings": "الإعدادات",
+
+  "language": "اللغة",
+  "notifications": "الإشعارات",
+  "privacy": "الخصوصية",
+  "logout": "تسجيل الخروج",
+
+  "news": "الأخبار",
+  "plasticTips": "نصائح لإعادة تدوير البلاستيك",
+  "plasticTipsSub": "كيفية فرز المخلفات بشكل صحيح",
+  "pickupUpdates": "تحديثات مواعيد الاستلام",
+  "pickupUpdatesSub": "مواعيد استلام جديدة في منطقتك"
+}
